@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Screen Size Test</title>
+</head>
+<body onload="size()">
+	<div align="CENTER">
+		<h3 id="screenSize"></h3>
+	</div>
+
+	<script type="text/javascript">
+		const windowOuterWidth  = window.outerWidth;
+		document.getElementById("screenSize").innerHTML =  windowOuterWidth + "px";
+	</script>
+
+</body>
+</html>
